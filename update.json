@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.21",
-  "url": "https://api.github.com/repos/supermandiao/weiyu/contents/apk/weiyu-1.21.apk",
-  "notes": "1. 验证应用内更新链路（这一版就是实测）\n2. 更新地址走 GitHub Contents API，raw 被墙也能拉到\n3. 内置 Gitee 备用地址，失效时自动切换",
+  "versionCode": 24,
+  "versionName": "1.22",
+  "url": "https://api.github.com/repos/supermandiao/weiyu/contents/apk/weiyu-1.22.apk",
+  "notes": "1. 新装不再预置示例人格和示例对话，界面是干净的\n2. 通讯录空列表会提示怎么建人格/导入记录\n3. 已安装的用户数据不受影响",
   "force": false
 }
