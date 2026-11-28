@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.21",
+  "versionCode": 22,
+  "versionName": "1.20",
   "url": "https://api.github.com/repos/supermandiao/weiyu/contents/apk/weiyu-1.20.apk",
-  "notes": "这是一条测试清单，用来验证弹窗与下载。\n正式发版把 versionCode 改成真实版本号即可。",
+  "notes": "1. 应用内更新\n2. 群聊去重、人格记忆互通",
   "force": false
 }
