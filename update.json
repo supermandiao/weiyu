@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.20",
-  "url": "https://api.github.com/repos/supermandiao/weiyu/contents/apk/weiyu-1.20.apk",
-  "notes": "1. 应用内更新\n2. 群聊去重、人格记忆互通",
+  "versionCode": 23,
+  "versionName": "1.21",
+  "url": "https://api.github.com/repos/supermandiao/weiyu/contents/apk/weiyu-1.21.apk",
+  "notes": "1. 验证应用内更新链路（这一版就是实测）\n2. 更新地址走 GitHub Contents API，raw 被墙也能拉到\n3. 内置 Gitee 备用地址，失效时自动切换",
   "force": false
 }
